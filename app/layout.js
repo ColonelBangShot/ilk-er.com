@@ -21,9 +21,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL = 'https://www.ilk-er.com';
-const TITLE = 'İlker Dege (Ilker Dege) | Hotel Sales & Front Office Manager, Antalya';
+const TITLE = 'İlker Dege (Ilker Dege) | Sales Manager, Siam Elegance & TUI BLUE Maviss';
 const DESCRIPTION =
-  'İlker Dege is a hotel sales and front office manager in Antalya, Turkey, with 20+ years in luxury and resort hospitality, including TUI BLUE Maviss, Siam Elegance, Radisson Blu and Crowne Plaza.';
+  'İlker Dege is Sales Manager for Siam Elegance Hotels & Spa and TUI BLUE Maviss in Antalya, Turkey, with 20+ years in luxury and resort hospitality, including front office management at Radisson Blu and Crowne Plaza.';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -54,7 +54,10 @@ const personJsonLd = {
   url: SITE_URL,
   email: 'mailto:ilker@ilk-er.com',
   jobTitle: 'Sales Manager',
-  worksFor: { '@type': 'Hotel', name: 'TUI BLUE Maviss' },
+  worksFor: [
+    { '@type': 'Hotel', name: 'Siam Elegance Hotels & Spa', url: 'https://www.siamelegancehotels.com' },
+    { '@type': 'Hotel', name: 'TUI BLUE Maviss' },
+  ],
   address: { '@type': 'PostalAddress', addressLocality: 'Antalya', addressCountry: 'TR' },
   knowsLanguage: ['tr', 'en', 'de', 'ru'],
   knowsAbout: ['Hotel front office management', 'Hotel sales', 'Revenue management', 'Opera PMS', 'Elektraweb'],

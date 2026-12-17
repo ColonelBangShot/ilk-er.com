@@ -7,7 +7,7 @@ export const SECTIONS = [
   {
     id: 'intro',
     kind: 'intro',
-    eyebrow: 'Hotel Sales & Front Office Manager',
+    eyebrow: 'Sales Manager · Siam Elegance & TUI BLUE Maviss',
     title: 'İlker DEGE',
     lead: '20+ years shaping guest experience across luxury & resort hospitality.',
     meta: 'TR · EN · DE · RU — Antalya, Turkey',
@@ -38,9 +38,9 @@ export const SECTIONS = [
     title: 'Career',
     lead: '20+ years in luxury & resort hospitality.',
     hotels: [
-      { name: 'TUI Blue Maviss', role: 'Sales Manager', period: '11/2026 — Present', location: 'Antalya, Turkey', brand: 'TUI' },
-      { name: 'TUI Blue Maviss', role: 'Front Office Manager', period: '05/2026 — 11/2026', location: 'Antalya, Turkey', brand: 'TUI' },
-      { name: 'Siam Elegance', role: 'Front Office Manager', period: '2025 — 2026', location: 'Antalya, Turkey', brand: 'Independent' },
+      { name: 'Siam Elegance Hotels & Spa · TUI BLUE Maviss', role: 'Sales Manager', period: '11/2026 — Present', location: 'Antalya, Turkey', brand: 'Siam · TUI' },
+      { name: 'TUI BLUE Maviss', role: 'Front Office Manager', period: '05/2026 — 11/2026', location: 'Antalya, Turkey', brand: 'TUI' },
+      { name: 'Siam Elegance Hotels & Spa', role: 'Front Office Manager', period: '2025 — 2026', location: 'Antalya, Turkey', brand: 'Independent' },
       { name: 'Radisson Blu Kaş', role: 'Front Office Manager', period: '08/2023 — 10/2023', location: 'Antalya, Turkey', brand: 'Radisson' },
       { name: 'Venezia Palace', role: 'Front Office Manager', period: '07/2021 — 06/2022', location: 'Antalya, Turkey', brand: 'Independent' },
       { name: 'Crowne Plaza Antalya', role: 'Front Office Manager', period: '09/2020 — 03/2021', location: 'Antalya, Turkey', brand: 'IHG' },
