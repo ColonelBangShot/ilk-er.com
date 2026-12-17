@@ -1,11 +1,10 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import dynamic from 'next/dynamic';
 import { SECTIONS } from './data';
 import styles from './experience.module.css';
 
-// 3D scene is client-only (WebGL) — never server-render it.
-const Scene = dynamic(() => import('./Scene'), { ssr: false });
+// 3D scene is client-only (WebGL) and guarded so a WebGL failure can't take the page down.
+import SceneGuard from './SceneGuard';
 
 export default function Experience() {
   const [active, setActive] = useState(0);
@@ -35,7 +34,7 @@ export default function Experience() {
       {/* ── Left: sticky 3D stage ── */}
       <div className={styles.stage}>
         <div className={styles.canvasWrap}>
-          <Scene section={section} />
+          <SceneGuard section={section} />
         </div>
         <div className={styles.stageMeta}>
           <b>{String(active + 1).padStart(2, '0')}</b> / {String(SECTIONS.length).padStart(2, '0')} — {section.id}
@@ -96,7 +95,7 @@ function Block({ section: s, activeNow }) {
           <p className={styles.lead}>{s.lead}</p>
           <div className={styles.rows}>
             {s.hotels.map((h) => (
-              <div className={styles.row} key={h.name}>
+              <div className={styles.row} key={`${h.name}-${h.period}`}>
                 <div>
                   <div className={styles.rowName}>{h.name}</div>
                   <div className={styles.rowRole}>{h.role} · {h.location}</div>
